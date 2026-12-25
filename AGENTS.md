@@ -34,7 +34,11 @@ Finds Zoho CRM leads and contacts that share a phone number. One Advanced I/O fu
 - Always pass the app to the service class, so calls run with the scope you chose. Pass a scope to `zcAuth.init` every time.
 - Failed SDK calls reject with a plain object `{ statusCode, code, message }`. The message can quote a whole reply.
 - The SDK sends a request again when the connection breaks, writes included.
-- Data Store numbers come back as text. `LIMIT start,count` counts rows from 1. A SELECT returns at most 300 rows.
+- Data Store numbers come back as text. `LIMIT start,count` counts rows from 1. A SELECT returns at most 300 rows by default.
 - COQL: at most 25 criteria and 2,000 records per call, brackets around each pair of conditions, and `limit offset, count` with the offset from 0.
 - The docs don't say that COQL accepts `like` on phone fields, or that it returns converted leads. Neither was tested with a real CRM.
 - Zoho CRM answers 204 with no body when nothing is found.
+
+## Limits
+
+- **Catalyst limits are defaults.** Do not tell the user that a limit makes something impossible. Catalyst support can raise soft limits on request (support@zohocatalyst.com). [Details](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).
