@@ -55,7 +55,7 @@ The quickest way is to open the repo in Claude Code, Codex or Cursor and paste t
 
 To do it yourself, you need Node.js 22 or later (I use 24), a Catalyst project, and the Catalyst CLI (`npm install -g zcatalyst-cli`, then `catalyst login`).
 
-1. Link the folder to your project. It keeps the existing `catalyst.json`.
+1. Link the folder to your project. It keeps the existing `catalyst.json`. The project ID is in the [General settings](https://docs.catalyst.zoho.com/en/getting-started/set-up-a-catalyst-project/general-settings/) of your project, and the org ID is part of the [console URL](https://docs.catalyst.zoho.com/en/getting-started/catalyst-organizations/).
 
    ```bash
    catalyst init --org YOUR_ORG_ID -p YOUR_PROJECT_ID -ni
