@@ -4,6 +4,8 @@ Finds Zoho CRM leads and contacts that share a phone number, even when it's writ
 
 I work on Catalyst at Zoho. This is my own example, not an official Zoho product.
 
+**About Catalyst by Zoho:** it is an [agent-ready, full-stack cloud](https://catalyst.zoho.com/). One project brings front-end hosting, functions, app hosting, databases, file storage, sign-in, jobs, events and AI services. Coding agents can work with it through [agent skills](https://catalyst.zoho.com/catalyst-agent-skills.html), an [MCP server](https://docs.catalyst.zoho.com/en/ai-toolkit/catalyst-mcp-server/overview/) and a [CLI mode without prompts](https://docs.catalyst.zoho.com/en/ai-toolkit/ni-cli/motivation/).
+
 **Not tested against a real Zoho CRM.** No CRM account or connection was used, so the CRM queries, the token from Connections, the webhook and the button are untested. The Catalyst side was tested live. See [Status](#status), and try step 6 with a test record before you rely on it.
 
 ## Try CRM's own check first
