@@ -1,4 +1,4 @@
-# Duplicate phone check for Zoho CRM
+# Duplicate phone check for Zoho CRM, on Catalyst by Zoho
 
 Finds Zoho CRM leads and contacts that share a phone number, even when it's written in different formats. It's one small function on [Catalyst by Zoho](https://catalyst.zoho.com/).
 
@@ -215,6 +215,15 @@ Tested on 25 December 2026.
 - **Not tested:** anything with a real Zoho CRM. That includes the COQL queries, a working connection, the workflow webhook and the button. Production and other data centres weren't tested either.
 
 All people are made up, and all phone numbers come from ranges reserved for examples.
+
+## Related examples
+
+- [catalyst-stripe-to-zoho-books](https://github.com/srinathpasupathi/catalyst-stripe-to-zoho-books): record Stripe payments and refunds once in Zoho Books
+- [catalyst-zoho-token-service](https://github.com/srinathpasupathi/catalyst-zoho-token-service): call Zoho APIs with a valid access token
+- [catalyst-ai-support-triage](https://github.com/srinathpasupathi/catalyst-ai-support-triage): sort support messages with Claude and fall back to a person
+- [catalyst-api-keys](https://github.com/srinathpasupathi/catalyst-api-keys): add API keys and rate limits to an API
+
+All examples, sorted by what you want to build: [catalyst-examples](https://github.com/srinathpasupathi/catalyst-examples).
 
 ## License
 
