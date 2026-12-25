@@ -1,0 +1,17 @@
+{
+  "deployment": {
+    "name": "duplicate_phone_check",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {
+      "WEBHOOK_SECRET": "replace-me",
+      "ZOHO_DC": "us",
+      "CONNECTION_NAME": "zoho_crm_read",
+      "DEFAULT_COUNTRY": "US",
+      "LEAD_PHONE_FIELDS": "Phone,Mobile",
+      "CONTACT_PHONE_FIELDS": "Phone,Mobile,Home_Phone,Other_Phone",
+      "READ_ALL": "false"
+    }
+  },
+  "execution": { "main": "index.js" }
+}

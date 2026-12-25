@@ -1,0 +1,10 @@
+{
+  "name": "catalyst-crm-duplicate-phone-check",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "setup": "npm ci --prefix functions/duplicate_phone_check",
+    "test": "node --test test/*.test.js"
+  }
+}
